@@ -1,7 +1,8 @@
 [
-  {"name": "Asha", "score": 82},
-  {"name": "Ravi", "score": 67},
-  {"name": "Meena", "score": 91},
-  {"name": "Kiran", "score": 74},
-  {"name": "Divya", "score": 88}
+  {"exam": "E1", "score": 85},
+  {"exam": "E2", "score": 90},
+  {"exam": "E3", "score": 88},
+  {"exam": "E4", "score": 92},
+  {"exam": "E5", "score": 90}
+
 ]
